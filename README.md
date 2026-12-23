@@ -7,6 +7,7 @@ I'm building a home lab to learn the skills a SOC (Security Operations Center) a
 | # | Write-up | Topics |
 |---|---|---|
 | 0.1 | [Installing Kali Linux on a laptop](00-foundations/01-kali-linux-setup.md) | Linux install, Secure Boot, password recovery, first commands |
+| 0.2 | [Learning Linux commands with Bandit](00-foundations/02-bandit-linux-basics.md) | SSH, reading files, hidden files, file types, searching with `find` |
 
 ## Cheat sheets
 
