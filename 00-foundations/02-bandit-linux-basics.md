@@ -81,7 +81,7 @@ cd inhere
 find . -type f -size 1033c
 cd maybehere07
 ls -a
-cat ./-file2
+cat ./.file2
 ```
 
 `find` searches a folder and everything inside it. `-type f` means files only, and `1033c` means exactly 1033 bytes. The match was a hidden file, so I needed `ls -a` again to see it.
