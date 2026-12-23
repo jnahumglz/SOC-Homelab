@@ -8,6 +8,10 @@ I'm building a home lab to learn the skills a SOC (Security Operations Center) a
 |---|---|---|
 | 0.1 | [Installing Kali Linux on a laptop](00-foundations/01-kali-linux-setup.md) | Linux install, Secure Boot, password recovery, first commands |
 
+## Cheat sheets
+
+- [Networking basics](00-foundations/03-networking-basics.md): key terms, common ports, commands, Wireshark filters, and what HTTPS hides
+
 ## Before I publish
 
 Hardware (MAC) addresses are hidden, and passwords are never included.
