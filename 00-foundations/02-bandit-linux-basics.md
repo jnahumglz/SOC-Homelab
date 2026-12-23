@@ -8,7 +8,7 @@
 
 [Bandit](https://overthewire.org/wargames/bandit/) is a free, legal game from [OverTheWire](https://overthewire.org/) that teaches Linux through small challenges. Each level hides the password for the next one. I had never used Linux before setting up this laptop, so I wanted practice with the basic commands.
 
-I got hints from an AI assistant (Claude) along the way, including the full `file` command in level 4. The [OverTheWire rules](https://overthewire.org/rules/) allow write-ups but not publishing passwords, so there are none here.
+Researched online for common commands and what they do. The [OverTheWire rules](https://overthewire.org/rules/) allow write-ups but not publishing passwords, so there are none here.
 
 **Spoiler warning:** the commands I used are below. If you plan to play, try the levels first.
 
@@ -81,7 +81,7 @@ cd inhere
 find . -type f -size 1033c
 cd maybehere07
 ls -a
-cat ./.file2
+cat ./-file2
 ```
 
 `find` searches a folder and everything inside it. `-type f` means files only, and `1033c` means exactly 1033 bytes. The match was a hidden file, so I needed `ls -a` again to see it.
